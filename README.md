@@ -1,3 +1,8 @@
+# Author
+
+Nate S
+5/22/2025
+
 # streaming-02-kafka
 
 [![API Reference](https://img.shields.io/badge/API--Utils-datafun--streaming-purple)](https://denisecase.github.io/datafun-streaming/api/)
@@ -22,7 +27,7 @@ We learn by doing.
 
 This project introduces Kafka producers and consumers.
 
-The project uses Kafka to move sales messages from a producer to a consumer.
+The project uses Kafka to move sales or currencies messages from a producer to a consumer.
 The producer sends messages to a Kafka topic.
 The consumer reads those messages one at a time and writes consumed records to CSV.
 
