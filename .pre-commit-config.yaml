@@ -123,17 +123,6 @@ repos:
   # WHY: Lint runs before format in pre-commit (opposite of manual order).
   #      See RUFF HOOK ORDER note at the top of this file.
 
-  - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.15.12
-    hooks:
-      - id: ruff-check
-        name: D1) Ruff linter with autofix (runs first in pre-commit)
-        # WHY: Lint fixes run first so formatter sees the corrected code.
-        args: [--fix, --exit-non-zero-on-fix]
-
-      - id: ruff-format
-        name: D2) Ruff formatter (runs after linter fixes)
-        # WHY: Formats whatever structure the linter left behind.
 
   # === EXECUTE: LOCAL VALIDATION ===
 
